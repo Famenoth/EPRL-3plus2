@@ -1,0 +1,45 @@
+{
+  "purpose": "Reproducible AD gradient/Hessian audit at both real critical points",
+  "parameters": {
+    "jS": 20,
+    "jL": 19,
+    "gamma": 0.7
+  },
+  "coordinate_system": {
+    "complex_coordinates": 44,
+    "group_coordinates": "g_a and tilde_g_a, a=0,...,3; g_4=tilde_g_4=I",
+    "projective_coordinates": "10 z coordinates and 10 w coordinates in fixed affine pivot charts",
+    "group_chart": "degree-4 Taylor polynomial of the matrix exponential",
+    "derivative_scope": "At the zero chart displacement, first and second derivatives agree with the exact matrix exponential chart",
+    "differentiation": "jax.grad and jax.hessian with holomorphic=True; JAX x64 enabled"
+  },
+  "software": {
+    "python": "3.13.5",
+    "numpy": "2.3.5",
+    "scipy": "1.17.0",
+    "jax": "0.9.0.1"
+  },
+  "results": {
+    "solution_0": {
+      "rho": 0.95,
+      "gradient_inf_norm": 4.459117867264933e-14,
+      "hessian_singular_min": 0.9125949720182868,
+      "hessian_singular_max": 146.70723804886524,
+      "hessian_condition_number": 160.758323842623,
+      "hessian_relative_symmetry_defect": 1.802602135177783e-16,
+      "action_real": -4.163336342344337e-15,
+      "action_imag": -58.70468985171273
+    },
+    "solution_1": {
+      "rho": 0.95,
+      "gradient_inf_norm": 2.9134418374455476e-14,
+      "hessian_singular_min": 1.0915552124197654,
+      "hessian_singular_max": 114.08370377682087,
+      "hessian_condition_number": 104.514826624225,
+      "hessian_relative_symmetry_defect": 1.7171071976443583e-16,
+      "action_real": -3.469446951953614e-16,
+      "action_imag": 178.08521068812485
+    }
+  },
+  "interpretation": "These are AD derivatives of the holomorphic action in the specified local charts. They are numerical reproducibility checks, not by themselves an analytic proof of stationarity. Imaginary action values are branch-dependent."
+}
