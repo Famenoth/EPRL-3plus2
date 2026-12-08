@@ -1,0 +1,10 @@
+
+cff-version: 1.2.0
+message: "If you use this software, please cite it using the metadata below."
+title: "Numerical Reproducibility Package for the Lorentzian EPRL 4-Simplex"
+authors:
+  - name: "Mário Sérgio Guilherme Junior"
+version: 1.0.0
+date-released: 2026-12-08
+repository-code: "https://github.com/Famenoth/EPRL-3plus2"
+license: MIT
