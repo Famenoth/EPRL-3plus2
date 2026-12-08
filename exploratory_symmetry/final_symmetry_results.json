@@ -1,0 +1,153 @@
+{
+  "rhoL": 0.9279607271383369,
+  "jS": 20.0,
+  "gamma": 0.7,
+  "branch": 1,
+  "transpositions": [
+    {
+      "name": "s01",
+      "D_real": [
+        [
+          -0.9999999999985694,
+          -9.115536210455794e-20
+        ],
+        [
+          -9.115867082700815e-20,
+          -0.9999999999985693
+        ]
+      ],
+      "D_imag": [
+        [
+          -7.637478738101652e-13,
+          -1.8354639554638002e-20
+        ],
+        [
+          -1.835483226928852e-20,
+          7.637050406908036e-13
+        ]
+      ],
+      "covariance": 3.719363423133178e-11,
+      "kernel_residual": 3.268160809840462e-11,
+      "gradient": 1.1013613854197661e-14
+    },
+    {
+      "name": "s02",
+      "D_real": [
+        [
+          -1.0000000000086606,
+          1.911673577466388e-19
+        ],
+        [
+          1.9115973244907338e-19,
+          -1.0000000000035278
+        ]
+      ],
+      "D_imag": [
+        [
+          1.4946887745527505e-11,
+          7.450320183048497e-20
+        ],
+        [
+          7.45156767769743e-20,
+          9.344127190745214e-12
+        ]
+      ],
+      "covariance": 3.433093402209715e-11,
+      "kernel_residual": 6.368610650304174e-11,
+      "gradient": 1.2854278014605906e-14
+    },
+    {
+      "name": "s12",
+      "D_real": [
+        [
+          -1.0000000000052023,
+          2.736269522704767e-19
+        ],
+        [
+          2.7362052659331274e-19,
+          -1.0000000000018046
+        ]
+      ],
+      "D_imag": [
+        [
+          1.4178327117189781e-11,
+          1.7539513136874595e-18
+        ],
+        [
+          1.7539583100181204e-18,
+          -7.419792775630796e-13
+        ]
+      ],
+      "covariance": 4.552534625265855e-11,
+      "kernel_residual": 6.813573862304639e-11,
+      "gradient": 1.4089235690163061e-14
+    }
+  ],
+  "cycle": {
+    "name": "c=(012)",
+    "D_real": [
+      [
+        1.0000000000020546,
+        2.7548319059010007e-18
+      ],
+      [
+        2.754837794932851e-18,
+        0.9999999999928304
+      ]
+    ],
+    "D_imag": [
+      [
+        3.254430675027075e-12,
+        2.9378104445065633e-20
+      ],
+      [
+        2.938803392214906e-20,
+        1.1663351407067068e-11
+      ]
+    ],
+    "covariance": 4.764619279639826e-11,
+    "kernel_residual": 5.500835293516039e-11,
+    "gradient": 1.3565635187711968e-14
+  },
+  "group_relation_metrics": {
+    "s01_square": 4.587067765430111e-12,
+    "s02_square": 3.990861198916904e-11,
+    "s12_square": 3.04562418028967e-11,
+    "s01_s12_equals_cycle": 2.1777204074893507e-11,
+    "s01_s12_cube": 4.1819225451549045e-11,
+    "s01_s12_s01_equals_s02": 1.1810243284789978e-11,
+    "s12_s01_s12_equals_s02": 1.622137759690079e-11,
+    "cycle_cube": 4.2664337106374607e-11
+  },
+  "full_44d_word_tests": [
+    {
+      "word": "s01^2",
+      "jacobian_identity": 1.8538903085355295e-10,
+      "kernel_preservation": 5.229416139715804e-11,
+      "hessian_covariance": 4.1060212343696186e-11,
+      "final_state_distance": 3.850743801726831e-15
+    },
+    {
+      "word": "s02^2",
+      "jacobian_identity": 1.875748967848741e-10,
+      "kernel_preservation": 5.2912179867259373e-11,
+      "hessian_covariance": 3.6227953875798775e-11,
+      "final_state_distance": 3.018840957606586e-15
+    },
+    {
+      "word": "s12^2",
+      "jacobian_identity": 2.1684084283416926e-10,
+      "kernel_preservation": 7.091931987159384e-11,
+      "hessian_covariance": 4.43691092217739e-11,
+      "final_state_distance": 4.249423100895072e-15
+    },
+    {
+      "word": "(s01 s12)^3",
+      "jacobian_identity": 4.6452065810738414e-10,
+      "kernel_preservation": 1.1931090973450356e-10,
+      "hessian_covariance": 1.0306618284188346e-10,
+      "central_lift_signs": "-I at vertices 0,1,2; +I at vertices 3,4"
+    }
+  ],
+  "interpretation": "The two-dimensional kernel carries sgn \u2295 sgn under the common frame/projective-chart identification: every transposition acts as -I_2 and the 3-cycle as +I_2. The odd maps are anti-linear and exchange gamma with -gamma; the semilinear composition law is D_i conjugate(D_j)."
+}

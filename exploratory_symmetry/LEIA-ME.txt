@@ -1,0 +1,40 @@
+PACOTE UNIFICADO — AUDITORIA DE SIMETRIA EPRL (3+2)
+
+Conteúdo
+--------
+1. Relatório consolidado:
+   symmetry_stage_report.md
+
+2. Ciclo c=(012):
+   cycle_invariant_chart.py
+   cycle_invariant_chart_results.npz
+   cycle_invariant_chart_summary.json
+   cycle_lifts.py
+   cycle_lifts_nearfold.py
+
+3. Transposições e lifts de Pin:
+   transposition_effective_maps.py
+   transposition_effective_maps.npz
+   transposition_effective_maps.json
+   transposition_pin_audit.py
+
+4. Auditorias e dados auxiliares:
+   frame_symmetry_audit.py
+   symmetry_pretest.csv
+   symmetry_continue.csv
+
+5. Scripts-base usados pela análise:
+   ls_bifurcation(2).py
+   complex_continuation(6).py
+   regge_phase_sweep(7).py
+
+Observações importantes
+-----------------------
+- Os arquivos NPZ contêm dados numéricos; os JSON/CSV contêm resumos e tabelas.
+- Os scripts-base foram preservados com os nomes originais. Alguns scripts podem
+  esperar módulos com nomes sem sufixos; para reproduzir, ajuste PYTHONPATH ou
+  copie/renomeie os módulos conforme os imports indicados no próprio código.
+- As matrizes efetivas das transposições ainda não devem ser combinadas como
+  representação de S3 antes da identificação rigorosa das cartas orientadas.
+- Os resultados são numéricos. Resíduos pequenos não substituem uma prova
+  analítica da invariância da ação complexificada.

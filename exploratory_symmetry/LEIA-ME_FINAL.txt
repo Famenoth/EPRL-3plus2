@@ -1,0 +1,19 @@
+PACOTE DE AUDITORIA EXPLORATÓRIA — AÇÃO SEMILINEAR DO SUBGRUPO S3
+
+Arquivos principais:
+- final_symmetry_audit.md: resultados numéricos de transporte para uma base comum.
+- final_symmetry_results.json: resultados consolidados.
+- frame_and_projective_chart_transport.py: matrizes das três transposições.
+- cycle_common_basis.py: matriz do ciclo c=(012).
+- group_word_audit.py: auditoria das relações no espaço de 44 coordenadas.
+
+Resultados reexecutados nesta auditoria:
+- D(c) ~= I_2;
+- fatores matriciais D(s01), D(s02), D(s12) ~= -I_2;
+- covariância da Hessiana das transposições: 3.4e-11 a 4.6e-11;
+- relações individuais s^2=1: resíduos do jacobiano completo de 1.85e-10 a 2.17e-10.
+
+QUALIFICAÇÃO ESSENCIAL:
+As transposições são anti-lineares e trocam gamma <-> -gamma. Portanto, são intertwiners semilineares entre setores, não uma representação linear de S3 em um setor fixo. A expressão sgn ⊕ sgn descreve apenas os fatores matriciais após a identificação das bases. Não usar esse resultado como prova de uma regra de seleção para o jato holomorfo em gamma fixo.
+
+A palavra de seis transposições (s01 s12)^3 está relatada no relatório original, mas não foi reexecutada nesta rodada. O teste transposition_canonical_chart_test.py também não foi validado nesta rodada. O arquivo symmetry_stage_report.md é histórico e contém matrizes em cartas distintas; não as multiplicar.
