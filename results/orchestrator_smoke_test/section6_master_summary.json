@@ -1,0 +1,35 @@
+{
+  "description": "Unified numerical workflow replacing unavailable lim1.py--lim5.py roles",
+  "rhoL": 0.9279607271383369,
+  "rho_real": 0.9062931121033184,
+  "continuation": [
+    {
+      "branch": 0,
+      "points": 5,
+      "last_rho": 0.925
+    }
+  ],
+  "runs": [
+    {
+      "branch": 0,
+      "side": "negative",
+      "mu": -7.3e-07,
+      "returncode": 0,
+      "command": [
+        "/opt/pyvenv/bin/python",
+        "/mnt/data/eprl_audit_fresh/ls_bifurcation.py",
+        "--branch",
+        "0",
+        "--mu=-7.3e-07",
+        "--starts",
+        "100",
+        "--step",
+        "2e-07",
+        "--out",
+        "/mnt/data/eprl_audit_fresh/orchestrator_smoke/branch0_negative",
+        "--track"
+      ]
+    }
+  ],
+  "caveat": "Multistart root finding is numerical evidence, not an exhaustive proof; inspect each per-run summary and LS tensor."
+}
