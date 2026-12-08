@@ -1,0 +1,45 @@
+{
+  "package_revision": "2026-12-08-synchronized",
+  "manuscript_source": "paper/Manuscrito_EPRL_revisado.tex",
+  "manuscript_source_origin": "Texto colado(20261208-095816).txt, with audited corrections",
+  "pdf_pages": 31,
+  "python": "3.13.5",
+  "numpy": "2.3.5",
+  "scipy": "1.17.0",
+  "jax": "0.9.0.1",
+  "jaxlib": "0.9.0.1",
+  "solver_policy": {
+    "general_default": {
+      "rtol": 1e-12,
+      "atol": 1e-14,
+      "criterion": "atol + rtol*max(1, initial_inf_norm)"
+    },
+    "exact_threshold_polish": {
+      "rtol": 0.0,
+      "atol": 2e-14
+    },
+    "reason": "double-precision Newton stagnates at residuals of order 1e-14; atol=1e-15 is not robustly attainable",
+    "historical_gamma_scan": {
+      "rtol": 0.0,
+      "atol": 2e-14,
+      "root_filter": 1e-08
+    }
+  },
+  "core_validation": {
+    "frame_reconstruction": "passed in prior audit; see AUDIT_REPORT.md",
+    "full_stationarity_gradient": "passed in prior audit; see AUDIT_REPORT.md",
+    "hessian_validation": "passed in prior audit; see AUDIT_REPORT.md",
+    "hessian_six_point_table": "passed in prior audit; see AUDIT_REPORT.md",
+    "regge_phase_80_cases": "passed; maximum phase residual 8.86e-10 rad",
+    "complex_continuation_csv": "regenerated; 22 rows, both parity-seeded trajectories",
+    "parity_hessian_scan": "regenerated; 90 rows, quoted ratios 5.276, 5.250, 5.247",
+    "solver_tolerance_comparison": "regenerated; same-path comparison in results/solver_tolerance_comparison.json",
+    "gamma_scan_driver": "added; full 16-run driver not executed in this packaging pass; historical CSVs retained"
+  },
+  "cleanup": {
+    "latex_build_artifacts_removed": true,
+    "pycache_removed": true,
+    "archive_uploaded_versions_removed": true,
+    "byte_identical_suffixed_scripts_removed": true
+  }
+}

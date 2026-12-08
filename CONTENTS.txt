@@ -1,0 +1,36 @@
+EPRL_3plus2_pacote_revisado.zip — revisão sincronizada 08/12/2026
+
+paper/
+  Manuscrito_EPRL_revisado.tex — fonte sincronizado e corrigido
+  Manuscrito_EPRL_revisado.pdf — compilado em duas passagens, 31 páginas
+  fig3_complex_saddle_continuation.png
+  fig4_regge_phase_verification.png
+
+code/
+  reconstruct_lorentz_frames.py
+  check_full_eprl_stationarity.py
+  repeat_eprl_hessian.py
+  hessian_scan.py
+  scan_hessian_table.py
+  regge_phase_sweep.py
+  complex_continuation.py
+  generate_complex_continuation_results.py
+  parity_hessian_scan.py
+  ls_bifurcation.py
+  local_fold_analysis.py
+  reproduce_section6.py
+  run_gamma_scan.py
+
+results/
+  resultados geométricos, estacionariedade, Hessiana e fase de Regge
+  complex_continuation_results.csv — 22 pontos
+  parity_hessian_scan.csv — 90 pontos
+  solver_tolerance_comparison.json e logs — comparação de tolerâncias
+  gamma_scan/ — CSVs históricos e saída separada para novas execuções
+
+exploratory_symmetry/
+  scripts e dados únicos da auditoria semilinear; não fazem parte da cadeia central
+
+AUDIT_REPORT.md, AUDITORIA_FINAL.md, SYMMETRY_REVIEW.md
+README.md, README_local_bifurcation.txt, GAMMA_SCAN_NOTES.md
+requirements.txt, run_manifest.json
