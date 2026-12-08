@@ -1,0 +1,44 @@
+{
+  "purpose": "Same-path comparison of the default mixed stopping criterion and a final absolute Newton polish at rho_L.",
+  "parameters": {
+    "rhoL": 0.9279607271383369,
+    "jS": 20.0,
+    "gamma": 0.7,
+    "branch": 0,
+    "mu_for_lift": 1.27e-06,
+    "diagnostic_random_starts": 20,
+    "reduced_root_filter_tolerance": 1e-08
+  },
+  "mixed_default": {
+    "solver_rtol": 1e-12,
+    "solver_atol": 1e-14,
+    "effective_threshold_at_rhoL": 1.01e-12,
+    "final_residual_at_rhoL": 7.735564948951649e-13,
+    "sigma44": 1.45744572783453e-07,
+    "sigma43": 2.6816873645141384e-07,
+    "sigma42": 1.0228965417609697,
+    "sigma42_over_sigma43": 3814376.5574489166,
+    "mixed_to_diagonal_cubic_ratio": 4.214492200537537e-06,
+    "roots_found": 4,
+    "full_lifts": 4,
+    "all_lifts_converged": true
+  },
+  "final_absolute_polish": {
+    "continuation_solver_rtol": 1e-12,
+    "continuation_solver_atol": 1e-14,
+    "polish_rtol": 0.0,
+    "polish_atol": 2e-14,
+    "polish_iterations": 4,
+    "final_residual_at_rhoL": 1.0805156823142814e-14,
+    "sigma44": 2.520845131995138e-08,
+    "sigma43": 4.7725647286675406e-08,
+    "sigma42": 1.0228962555381091,
+    "sigma42_over_sigma43": 21432841.95589513,
+    "mixed_to_diagonal_cubic_ratio": 8.054210417932328e-07,
+    "roots_found": 4,
+    "full_lifts": 4,
+    "all_lifts_converged": true
+  },
+  "interpretation": "The final absolute polish improves the residual by about two orders and increases the singular-value gap from 3.81e6 to 2.14e7. The result is still double-precision numerical evidence, not a certified two-dimensional kernel. A stricter 1e-15 absolute target was not used because Newton stagnates at residuals of order 1e-14 in double precision.",
+  "reproducibility": "Run code/ls_bifurcation.py with branch=0, gamma=0.7, mu=1.27e-6, starts=20; compare default settings against --no-polish. The public gamma scan driver is code/run_gamma_scan.py."
+}

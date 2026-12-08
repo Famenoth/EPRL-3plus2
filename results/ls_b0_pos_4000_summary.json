@@ -1,0 +1,19 @@
+{
+  "rhoL": 0.9279607271383369,
+  "rho0": 0.9279607271383369,
+  "mu": 1.27e-06,
+  "branch": 0,
+  "roots_found": 4,
+  "lifted": 4,
+  "all_lifts_converged": true,
+  "tracking_enabled": false,
+  "track_end": 0.95,
+  "tracking": [],
+  "tracked_solutions_distinct": null,
+  "mixed_to_diagonal_cubic_ratio": 3.242475288081744e-07,
+  "bilinear_orthonormality_error": 9.093840150344356e-16,
+  "solver_rtol": 0.0,
+  "solver_atol": 2e-14,
+  "solver_mode": "historical absolute tolerance",
+  "ls_root_residual_tolerance": 1e-08
+}

@@ -1,0 +1,105 @@
+continue rho=0.950000000000 ok=True residual=1.188e-13
+continue rho=0.949749553717 ok=True residual=3.793e-14
+continue rho=0.949499107435 ok=True residual=4.863e-14
+continue rho=0.949248661152 ok=True residual=4.305e-14
+continue rho=0.948998214870 ok=True residual=3.841e-14
+continue rho=0.948747768587 ok=True residual=5.688e-14
+continue rho=0.948497322305 ok=True residual=3.826e-14
+continue rho=0.948246876022 ok=True residual=4.185e-14
+continue rho=0.947996429740 ok=True residual=4.882e-14
+continue rho=0.947745983457 ok=True residual=5.213e-14
+continue rho=0.947495537175 ok=True residual=4.781e-14
+continue rho=0.947245090892 ok=True residual=4.470e-14
+continue rho=0.946994644610 ok=True residual=5.496e-14
+continue rho=0.946744198327 ok=True residual=4.608e-14
+continue rho=0.946493752045 ok=True residual=4.897e-14
+continue rho=0.946243305762 ok=True residual=6.107e-14
+continue rho=0.945992859480 ok=True residual=6.412e-14
+continue rho=0.945742413197 ok=True residual=5.851e-14
+continue rho=0.945491966915 ok=True residual=5.290e-14
+continue rho=0.945241520632 ok=True residual=5.721e-14
+continue rho=0.944991074350 ok=True residual=6.356e-14
+continue rho=0.944740628067 ok=True residual=7.221e-14
+continue rho=0.944490181785 ok=True residual=6.607e-14
+continue rho=0.944239735502 ok=True residual=7.238e-14
+continue rho=0.943989289220 ok=True residual=7.662e-14
+continue rho=0.943738842937 ok=True residual=8.034e-14
+continue rho=0.943488396655 ok=True residual=8.826e-14
+continue rho=0.943237950372 ok=True residual=9.828e-14
+continue rho=0.942987504089 ok=True residual=9.446e-14
+continue rho=0.942737057807 ok=True residual=1.011e-13
+continue rho=0.942486611524 ok=True residual=1.084e-13
+continue rho=0.942236165242 ok=True residual=1.202e-13
+continue rho=0.941985718959 ok=True residual=1.195e-13
+continue rho=0.941735272677 ok=True residual=1.283e-13
+continue rho=0.941484826394 ok=True residual=1.311e-13
+continue rho=0.941234380112 ok=True residual=1.531e-13
+continue rho=0.940983933829 ok=True residual=1.487e-13
+continue rho=0.940733487547 ok=True residual=1.801e-13
+continue rho=0.940483041264 ok=True residual=1.839e-13
+continue rho=0.940232594982 ok=True residual=1.921e-13
+continue rho=0.939982148699 ok=True residual=2.198e-13
+continue rho=0.939731702417 ok=True residual=2.319e-13
+continue rho=0.939481256134 ok=True residual=2.508e-13
+continue rho=0.939230809852 ok=True residual=2.696e-13
+continue rho=0.938980363569 ok=True residual=2.926e-13
+continue rho=0.938729917287 ok=True residual=3.270e-13
+continue rho=0.938479471004 ok=True residual=3.504e-13
+continue rho=0.938229024722 ok=True residual=3.816e-13
+continue rho=0.937978578439 ok=True residual=4.221e-13
+continue rho=0.937728132157 ok=True residual=4.696e-13
+continue rho=0.937477685874 ok=True residual=5.123e-13
+continue rho=0.937227239592 ok=True residual=5.680e-13
+continue rho=0.936976793309 ok=True residual=6.363e-13
+continue rho=0.936726347026 ok=True residual=7.055e-13
+continue rho=0.936475900744 ok=True residual=7.955e-13
+continue rho=0.936225454461 ok=True residual=8.897e-13
+continue rho=0.935975008179 ok=True residual=1.192e-14
+continue rho=0.935724561896 ok=True residual=1.332e-14
+continue rho=0.935474115614 ok=True residual=1.411e-14
+continue rho=0.935223669331 ok=True residual=1.638e-14
+continue rho=0.934973223049 ok=True residual=1.093e-14
+continue rho=0.934722776766 ok=True residual=1.443e-14
+continue rho=0.934472330484 ok=True residual=1.246e-14
+continue rho=0.934221884201 ok=True residual=1.465e-14
+continue rho=0.933971437919 ok=True residual=1.507e-14
+continue rho=0.933720991636 ok=True residual=1.079e-14
+continue rho=0.933470545354 ok=True residual=1.465e-14
+continue rho=0.933220099071 ok=True residual=1.423e-14
+continue rho=0.932969652789 ok=True residual=1.278e-14
+continue rho=0.932719206506 ok=True residual=1.387e-14
+continue rho=0.932468760224 ok=True residual=1.084e-14
+continue rho=0.932218313941 ok=True residual=1.081e-14
+continue rho=0.931967867659 ok=True residual=1.247e-14
+continue rho=0.931717421376 ok=True residual=1.075e-14
+continue rho=0.931466975094 ok=True residual=1.079e-14
+continue rho=0.931216528811 ok=True residual=1.805e-14
+continue rho=0.930966082529 ok=True residual=1.100e-14
+continue rho=0.930715636246 ok=True residual=1.432e-14
+continue rho=0.930465189964 ok=True residual=1.123e-14
+continue rho=0.930214743681 ok=True residual=1.465e-14
+continue rho=0.929964297398 ok=True residual=1.281e-14
+continue rho=0.929713851116 ok=True residual=9.441e-15
+continue rho=0.929463404833 ok=True residual=8.882e-15
+continue rho=0.929212958551 ok=True residual=1.132e-14
+continue rho=0.928962512268 ok=True residual=1.237e-14
+continue rho=0.928712065986 ok=True residual=8.449e-15
+continue rho=0.928461619703 ok=True residual=3.436e-14
+continue rho=0.928211173421 ok=True residual=1.202e-14
+continue rho=0.927960727138 ok=True residual=7.736e-13
+rhoL= 0.9279607271383369 rho0= 0.9279607271383369 mu= 1.27e-06
+two smallest Hessian singular values: [2.68168736e-07 1.45744573e-07]
+Q^T Q= [[ 1.00000000e+00-3.32410035e-16j -1.08807089e-22-9.58265456e-22j]
+ [-1.08807089e-22-9.58265456e-22j  1.00000000e+00+2.01668741e-16j]]
+A= [-28.72413611-21.90642625j  28.72394883-21.90645633j]
+T= [[[ 4.68188424e-01+4.21696243e-01j  1.54227605e-06+4.87906275e-07j]
+  [ 1.54227605e-06+4.87906274e-07j  2.41682626e-06-1.10043279e-06j]]
+
+ [[ 1.54227605e-06+4.87906274e-07j  2.41682627e-06-1.10043279e-06j]
+  [ 2.41682626e-06-1.10043279e-06j -4.68190826e-01+4.21694248e-01j]]]
+max mixed/diagonal cubic coefficient ratio= 4.214492200537537e-06
+leading LS roots found: 4
+{'root': 0, 's1_re': np.float64(0.012057297875505399), 's1_im': np.float64(-0.0004925210813400151), 's2_re': np.float64(-0.012057218464174754), 's2_im': np.float64(-0.0004924767142231775), 'converged': True, 'residual': 5.4930801582266855e-14, 'reality_defect': np.float64(0.012455365780104834), 'ReS': -6.047269004855194e-07, 'ImS': -58.305571860406246}
+{'root': 1, 's1_re': np.float64(-0.012057240474658256), 's1_im': np.float64(0.0004924977550489663), 's2_re': np.float64(-0.012057316625969802), 's2_im': np.float64(-0.0004925033642425187), 'converged': True, 'residual': 6.16628702151082e-14, 'reality_defect': np.float64(2.568943806785304e-13), 'ReS': 1.1106655778000795e-14, 'ImS': -58.3055714370974}
+{'root': 2, 's1_re': np.float64(-0.012057297875524295), 's1_im': np.float64(0.00049252108073099), 's2_re': np.float64(0.012057218463423024), 's2_im': np.float64(0.000492476713961386), 'converged': True, 'residual': 6.658376894816097e-14, 'reality_defect': np.float64(0.012455365780135874), 'ReS': 6.047269232312136e-07, 'ImS': -58.30557186040619}
+{'root': 3, 's1_re': np.float64(0.012057240474675783), 's1_im': np.float64(-0.0004924977550857615), 's2_re': np.float64(0.012057316626043186), 's2_im': np.float64(0.0004925033641662916), 'converged': True, 'residual': 5.961391094384479e-14, 'reality_defect': np.float64(3.8722974844352575e-13), 'ReS': -1.2638314022883199e-14, 'ImS': -58.30557228371501}

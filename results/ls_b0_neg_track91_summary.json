@@ -1,0 +1,46 @@
+{
+  "rhoL": 0.9279607271383369,
+  "rho0": 0.9279607271383369,
+  "mu": -7.3e-07,
+  "branch": 0,
+  "roots_found": 4,
+  "lifted": 4,
+  "all_lifts_converged": true,
+  "tracking_enabled": true,
+  "track_end": 0.91,
+  "tracking": [
+    {
+      "root": 0,
+      "points": 29,
+      "reached_rho": 0.91,
+      "complete": true
+    },
+    {
+      "root": 1,
+      "points": 29,
+      "reached_rho": 0.91,
+      "complete": true
+    },
+    {
+      "root": 2,
+      "points": 29,
+      "reached_rho": 0.91,
+      "complete": true
+    },
+    {
+      "root": 3,
+      "points": 30,
+      "reached_rho": 0.91,
+      "complete": true
+    }
+  ],
+  "tracked_solutions_distinct": true,
+  "mixed_to_diagonal_cubic_ratio": 3.242475288081744e-07,
+  "bilinear_orthonormality_error": 9.093840150344356e-16,
+  "solver_rtol": 0.0,
+  "solver_atol": 2e-14,
+  "solver_mode": "historical absolute tolerance",
+  "ls_root_residual_tolerance": 1e-08,
+  "tracking_solver_rtol": 0.0,
+  "tracking_solver_atol": 2e-12
+}
